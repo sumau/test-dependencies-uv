@@ -1,0 +1,5 @@
+[project]
+dependencies = [
+  "aiohttp==3.7.0",
+  "apache-airflow==2.6.3",
+]
